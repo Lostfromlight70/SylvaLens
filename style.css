@@ -89,7 +89,7 @@ img {
 .logo img {
     display: block;
     width: auto;
-    height: clamp(2.5rem, 3.8vw, 3.1rem);
+    height: clamp(3.4rem, 5vw, 4.1rem);
 }
 
 .nav-menu {
