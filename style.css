@@ -1047,6 +1047,13 @@ section h2 {
     background-clip: text;
 }
 
+/* The hero line sits on a dark photo, so keep it one light colour */
+.hero .hero-header {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    color: var(--text-color);
+}
+
 @keyframes fadeInUp {
     from {
         opacity: 0;

@@ -32,6 +32,3 @@ yarn-error.log*
 # Windows image file caches
 ehthumbs.db
 Icon?*
-
-# Temporary React Native / processing files
-*ReactNativeBlobUtilTmp*
