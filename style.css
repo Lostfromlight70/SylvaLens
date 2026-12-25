@@ -303,9 +303,20 @@ img {
 }
 
 .service-icon {
-    font-size: 2.5rem;
     margin-bottom: 1rem;
     color: var(--accent-gold);
+}
+
+.service-icon svg {
+    display: block;
+    width: 3.25rem;
+    height: 3.25rem;
+    margin: 0 auto;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .service-card h3 {
@@ -754,9 +765,15 @@ img {
     background: linear-gradient(135deg, var(--accent-emerald), var(--accent-gold));
 }
 
+/* Camera icon, drawn in the same colour as the button text */
 .gallery-btn::before {
-    content: '📸';
-    font-size: 1.1rem;
+    content: '';
+    width: 1.25rem;
+    height: 1.25rem;
+    background: currentColor;
+    -webkit-mask: var(--camera-icon) center / contain no-repeat;
+    mask: var(--camera-icon) center / contain no-repeat;
+    --camera-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M3 8h4l2-3h6l2 3h4v11H3Z'/%3E%3Ccircle cx='12' cy='13' r='3.5'/%3E%3C/svg%3E");
 }
 
 .gallery {
