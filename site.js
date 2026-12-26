@@ -8,24 +8,13 @@ if (slides.length > 1 && !still) {
         const next = (current + 1) % slides.length;
         if (!slides[next].src) slides[next].src = slides[next].dataset.src;
         slides[next].decode().then(() => {
-            slides[current].classList.remove('active');
-            slides[next].classList.add('active');
+            slides.forEach((slide) => slide.classList.remove('under', 'sweep'));
+            slides[current].classList.replace('active', 'under');
+            slides[next].classList.add('active', 'sweep');
             current = next;
         }).catch(() => {});
     }, 5000);
 }
-
-// ---------- Home: pointing at a category shows its photo ----------
-const names = [...document.querySelectorAll('.browse-list a')];
-const previews = [...document.querySelectorAll('.browse-photo img')];
-names.forEach((name, i) => {
-    const show = () => {
-        names.forEach((other, k) => other.classList.toggle('active', k === i));
-        previews.forEach((photo, k) => photo.classList.toggle('active', k === i));
-    };
-    name.addEventListener('pointerenter', (event) => { if (event.pointerType === 'mouse') show(); });
-    name.addEventListener('focus', show);
-});
 
 // ---------- Home: tidy the phone number before the form is sent ----------
 const form = document.getElementById('contact-form');

@@ -8,7 +8,7 @@
     <meta name="description" content="Professional wedding, portrait, sports and ceremony photography by Sylva Lens.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@0;1&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap">
     <link rel="icon" href="logo/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="logo/icon-180.png">
     <link rel="stylesheet" href="style.css">
@@ -16,13 +16,11 @@
 <body>
     <nav class="navbar" aria-label="Main">
         <div class="container nav-container">
+            <a class="logo" href="index.html"><img src="logo/sylva-lens-silver.svg" alt="Sylva Lens, home" width="184" height="72"></a>
             <ul class="nav-menu">
                 <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="portfolio.html">Portfolio</a></li>
-            </ul>
-            <a class="logo" href="index.html"><img src="logo/sylva-lens-dark.svg" alt="Sylva Lens, home" width="174" height="68"></a>
-            <ul class="nav-menu right">
                 <li><a href="#services">Services</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -33,13 +31,14 @@
         <section class="hero" id="home">
             <div class="hero-text">
                 <h1>Sylva Lens</h1>
-                <p class="italic">Bring your visions into reality</p>
+                <p class="tagline">Bring your visions into reality</p>
                 <p class="hero-subtitle">Professional photography services that capture the essence of your most precious moments.</p>
                 <div class="hero-buttons">
                     <a class="button solid" href="#contact">Book a shoot</a>
                     <a class="button" href="portfolio.html">View portfolio</a>
                 </div>
             </div>
+            <span class="ray" aria-hidden="true"></span>
             <div class="hero-photos">
                 <img class="active" src="Home/water.webp" alt="Water running down a man's face in warm light" fetchpriority="high">
                 <img data-src="Home/railing.webp" alt="">
@@ -48,26 +47,23 @@
             </div>
         </section>
 
-        <section class="section container browse" id="portfolio">
-            <div class="browse-photo">
-                <img src="Weddings/DSC_7982.webp" width="800" height="1200" alt="Weddings photograph by Sylva Lens" class="active" loading="lazy">
-                <img src="Portraits/IMG_7273%20copy.webp" width="960" height="1200" alt="Portraits photograph by Sylva Lens" loading="lazy">
-                <img src="Ceremonies/IMG_0589%20copy.webp" width="960" height="1200" alt="Ceremonies photograph by Sylva Lens" loading="lazy">
-                <img src="Pre%20weddings/Snapseed.webp" width="857" height="1200" alt="Pre Wedding photograph by Sylva Lens" loading="lazy">
-                <img src="Sports/IMG_7199.webp" width="1200" height="800" alt="Sports photograph by Sylva Lens" loading="lazy">
-                <img src="Creative/IMG_8815.webp" width="960" height="1200" alt="Creative photograph by Sylva Lens" loading="lazy">
-            </div>
-            <div class="browse-text">
-                <h2>Portfolio</h2>
-                <ul class="browse-list">
-                    <li><a class="active" href="weddings.html">Weddings</a></li>
-                    <li><a href="portraits.html">Portraits</a></li>
-                    <li><a href="ceremonies.html">Ceremonies</a></li>
-                    <li><a href="pre-weddings.html">Pre Wedding</a></li>
-                    <li><a href="sports.html">Sports</a></li>
-                    <li><a href="creative.html">Creative</a></li>
-                </ul>
+        <section class="section film-section" id="portfolio">
+            <div class="container film-head">
+                <h2>From the portfolio</h2>
                 <a class="button" href="portfolio.html">View portfolio</a>
+            </div>
+            <div class="film" tabindex="0" role="region" aria-label="Photos from the portfolio, scroll sideways">
+                <div class="film-strip">
+                    <a href="weddings.html"><img src="Weddings/IMG_1846.webp" width="857" height="1200" alt="Weddings" loading="lazy"><span>Weddings</span></a>
+                    <a href="creative.html"><img src="Creative/IMG_8815.webp" width="960" height="1200" alt="Creative" loading="lazy"><span>Creative</span></a>
+                    <a href="pre-weddings.html"><img src="Pre%20weddings/IMG_9757%20copy.webp" width="960" height="1200" alt="Pre Wedding" loading="lazy"><span>Pre Wedding</span></a>
+                    <a href="portraits.html"><img src="Portraits/IMG_3073.webp" width="1200" height="857" alt="Portraits" loading="lazy"><span>Portraits</span></a>
+                    <a href="sports.html"><img src="Sports/IMG_7198.webp" width="1200" height="800" alt="Sports" loading="lazy"><span>Sports</span></a>
+                    <a href="ceremonies.html"><img src="Ceremonies/IMG_0589%20copy.webp" width="960" height="1200" alt="Ceremonies" loading="lazy"><span>Ceremonies</span></a>
+                    <a href="weddings.html"><img src="Weddings/IMG_1853.webp" width="1200" height="857" alt="Weddings" loading="lazy"><span>Weddings</span></a>
+                    <a href="portraits.html"><img src="Portraits/IMG_7273%20copy.webp" width="960" height="1200" alt="Portraits" loading="lazy"><span>Portraits</span></a>
+                    <a href="creative.html"><img src="Creative/ReactNativeBlobUtilTmp_7cxhvv4bag9mkzsoqfj67h.webp" width="857" height="1200" alt="Creative" loading="lazy"><span>Creative</span></a>
+                </div>
             </div>
         </section>
 
@@ -104,7 +100,7 @@
                 <p>Sylva Lens is a creative photography brand dedicated to capturing moments with depth, emotion and intention. Built on a passion for visual storytelling, the brand focuses on turning everyday scenes into timeless images that speak without words.</p>
                 <p>Every image created under Sylva Lens is a careful balance of light, mood, and composition where detail is not overlooked, and simplicity becomes sophistication. With a distinct cinematic style, the brand captures more than just appearances, it captures presence, emotion, and identity in its most polished form.</p>
                 <p>Sylva Lens is committed to delivering a tailored visual experience, where each frame feels exclusive, timeless and artfully curated. Designed for those who value quality and distinction, the brand stands as a signature of modern elegance in photography.</p>
-                <p class="italic">With Sylva Lens, trust and customer satisfaction is what we prioritise. So give us a call/dm and you wouldn't regret it.</p>
+                <p class="tagline">With Sylva Lens, trust and customer satisfaction is what we prioritise. So give us a call/dm and you wouldn't regret it.</p>
             </div>
         </section>
 
@@ -112,15 +108,15 @@
             <h2>Client testimonials</h2>
             <div class="testimonial-grid">
                 <blockquote>
-                    <p class="italic">&ldquo;Sylva Lens captured our wedding day perfectly. Every photo tells a story and brings back the emotions of that beautiful day. Highly recommended!&rdquo;</p>
+                    <p>&ldquo;Sylva Lens captured our wedding day perfectly. Every photo tells a story and brings back the emotions of that beautiful day. Highly recommended!&rdquo;</p>
                     <cite>Amal</cite>
                 </blockquote>
                 <blockquote>
-                    <p class="italic">&ldquo;Amazing experience and excellent delivery. Highly recommended.&rdquo;</p>
+                    <p>&ldquo;Amazing experience and excellent delivery. Highly recommended.&rdquo;</p>
                     <cite>Hafsah</cite>
                 </blockquote>
                 <blockquote>
-                    <p class="italic">&ldquo;Creative, professional, and quick response. Perfect results!&rdquo;</p>
+                    <p>&ldquo;Creative, professional, and quick response. Perfect results!&rdquo;</p>
                     <cite>Haneefa</cite>
                 </blockquote>
             </div>

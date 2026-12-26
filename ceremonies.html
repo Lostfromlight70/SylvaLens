@@ -8,7 +8,7 @@
     <meta name="description" content="Special events and milestone celebrations. Ceremonies photography by Sylva Lens.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@0;1&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap">
     <link rel="icon" href="logo/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="logo/icon-180.png">
     <link rel="stylesheet" href="style.css">
@@ -16,13 +16,11 @@
 <body>
     <nav class="navbar" aria-label="Main">
         <div class="container nav-container">
+            <a class="logo" href="index.html"><img src="logo/sylva-lens-silver.svg" alt="Sylva Lens, home" width="184" height="72"></a>
             <ul class="nav-menu">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="index.html#about">About</a></li>
                 <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
-            </ul>
-            <a class="logo" href="index.html"><img src="logo/sylva-lens-dark.svg" alt="Sylva Lens, home" width="174" height="68"></a>
-            <ul class="nav-menu right">
                 <li><a href="index.html#services">Services</a></li>
                 <li><a href="index.html#contact">Contact</a></li>
             </ul>
@@ -30,10 +28,18 @@
     </nav>
 
     <main>
-        <header class="page-title">
+        <header class="page-title container">
             <h1>Ceremonies</h1>
-            <p class="italic">Special events and milestone celebrations</p>
+            <p>Special events and milestone celebrations</p>
         </header>
+        <nav class="gallery-links container" aria-label="Galleries">
+            <a href="weddings.html">Weddings</a>
+            <a href="portraits.html">Portraits</a>
+            <a href="ceremonies.html" aria-current="page">Ceremonies</a>
+            <a href="pre-weddings.html">Pre Wedding</a>
+            <a href="sports.html">Sports</a>
+            <a href="creative.html">Creative</a>
+        </nav>
         <div class="container gallery">
             <button class="photo" type="button" aria-label="Open photo 1 of 12"><img src="Ceremonies/IMG_0448.webp" width="1200" height="800" alt="Ceremony photograph 1 by Sylva Lens"></button>
             <button class="photo" type="button" aria-label="Open photo 2 of 12"><img src="Ceremonies/IMG_0499.webp" width="1200" height="800" alt="Ceremony photograph 2 by Sylva Lens"></button>
@@ -48,8 +54,8 @@
             <button class="photo" type="button" aria-label="Open photo 11 of 12"><img src="Ceremonies/IMG_5972.webp" width="1200" height="800" alt="Ceremony photograph 11 by Sylva Lens" loading="lazy"></button>
             <button class="photo" type="button" aria-label="Open photo 12 of 12"><img src="Ceremonies/IMG_5975.webp" width="1200" height="800" alt="Ceremony photograph 12 by Sylva Lens" loading="lazy"></button>
         </div>
-        <section class="next-gallery">
-            <p class="italic">Next gallery</p>
+        <section class="next-gallery container">
+            <p>Next gallery</p>
             <h2>Pre Wedding</h2>
             <a class="button solid" href="pre-weddings.html">View Pre Wedding</a>
             <a class="button" href="portfolio.html">Back to portfolio</a>
