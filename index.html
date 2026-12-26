@@ -1,620 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#ffd700">
-    <title>Sylva Lens - Portfolio</title>
-
-    <!-- DNS prefetch for image domains (if using CDN in future) -->
-    <link rel="dns-prefetch" href="//fonts.googleapis.com">
-    <link rel="dns-prefetch" href="//fonts.gstatic.com">
-
+    <meta name="theme-color" content="#ffffff">
+    <title>Sylva Lens | Photography</title>
+    <meta name="description" content="Professional wedding, portrait, sports and ceremony photography by Sylva Lens.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-
-    <!-- Preload critical images -->
-    <link rel="preload" as="image" href="Weddings/DSC_2202.jpg" type="image/jpeg">
-    <link rel="preload" as="image" href="Weddings/DSC_2211.jpg" type="image/jpeg">
-    <link rel="preload" as="image" href="Weddings/DSC_2215.jpg" type="image/jpeg">
-
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@0;1&display=swap">
     <link rel="icon" href="logo/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="logo/icon-180.png">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo"><img src="logo/sylva-lens.svg" alt="Sylva Lens" width="164" height="64"></div>
+    <nav class="navbar" aria-label="Main">
+        <div class="container nav-container">
             <ul class="nav-menu">
-                <li><a href="#home">Home</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+            </ul>
+            <a class="logo" href="index.html"><img src="logo/sylva-lens-dark.svg" alt="Sylva Lens, home" width="174" height="68"></a>
+            <ul class="nav-menu right">
+                <li><a href="#services">Services</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Sylva Lens</h1>
-            <h2 class="hero-header">BRING YOUR VISIONS INTO REALITY</h2>
-            <p class="hero-subtitle">Professional photography services that capture the essence of your most precious
-                moments.</p>
-        </div>
-    </section>
-
-    <!-- Hero CTA -->
-    <section class="hero-cta">
-        <div class="container">
-            <p class="hero-cta-text">Ready to capture your best moment?</p>
-            <div class="hero-cta-buttons">
-                <a class="btn primary-btn" href="#contact">Book a Shoot</a>
-                <a class="btn secondary-btn" href="#portfolio">View Portfolio</a>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <h1>Sylva Lens</h1>
+                <p class="italic">Bring your visions into reality</p>
+                <p class="hero-subtitle">Professional photography services that capture the essence of your most precious moments.</p>
+                <div class="hero-buttons">
+                    <a class="button solid" href="#contact">Book a shoot</a>
+                    <a class="button" href="portfolio.html">View portfolio</a>
+                </div>
             </div>
-        </div>
-    </section>
+            <div class="hero-photos">
+                <img class="active" src="Home/water.webp" alt="Water running down a man's face in warm light" fetchpriority="high">
+                <img data-src="Home/railing.webp" alt="">
+                <img data-src="Home/caps.webp" alt="">
+                <img data-src="Home/silhouette.webp" alt="">
+            </div>
+        </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <div class="container">
-            <h2>Our Services</h2>
+        <section class="section container browse" id="portfolio">
+            <div class="browse-photo">
+                <img src="Weddings/DSC_7982.webp" width="800" height="1200" alt="Weddings photograph by Sylva Lens" class="active" loading="lazy">
+                <img src="Portraits/IMG_7273%20copy.webp" width="960" height="1200" alt="Portraits photograph by Sylva Lens" loading="lazy">
+                <img src="Ceremonies/IMG_0589%20copy.webp" width="960" height="1200" alt="Ceremonies photograph by Sylva Lens" loading="lazy">
+                <img src="Pre%20weddings/Snapseed.webp" width="857" height="1200" alt="Pre Wedding photograph by Sylva Lens" loading="lazy">
+                <img src="Sports/IMG_7199.webp" width="1200" height="800" alt="Sports photograph by Sylva Lens" loading="lazy">
+                <img src="Creative/IMG_8815.webp" width="960" height="1200" alt="Creative photograph by Sylva Lens" loading="lazy">
+            </div>
+            <div class="browse-text">
+                <h2>Portfolio</h2>
+                <ul class="browse-list">
+                    <li><a class="active" href="weddings.html">Weddings</a></li>
+                    <li><a href="portraits.html">Portraits</a></li>
+                    <li><a href="ceremonies.html">Ceremonies</a></li>
+                    <li><a href="pre-weddings.html">Pre Wedding</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="creative.html">Creative</a></li>
+                </ul>
+                <a class="button" href="portfolio.html">View portfolio</a>
+            </div>
+        </section>
+
+        <section class="section container" id="services">
+            <h2>Our services</h2>
             <div class="service-grid">
-                <div class="service-card">
+                <div>
                     <div class="service-icon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="17.5" cy="29" r="11.5"/><circle cx="30.5" cy="29" r="11.5"/><path d="M13 9.5 17.5 5 22 9.5 17.5 15.5Z"/></svg></div>
                     <h3>Weddings</h3>
-                    <p>Capture the magic of your special day with our comprehensive wedding photography services, from
-                        intimate ceremonies to grand celebrations.</p>
+                    <p>Capture the magic of your special day with our comprehensive wedding photography services, from intimate ceremonies to grand celebrations.</p>
                 </div>
-                <div class="service-card">
+                <div>
                     <div class="service-icon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 14V6h8M34 6h8v8M42 34v8h-8M14 42H6v-8"/><circle cx="24" cy="19" r="6"/><path d="M13 36c0-6 5-9.500 11-9.500S35 30 35 36"/></svg></div>
                     <h3>Portrait</h3>
-                    <p>Professional headshots and personal portraits that showcase your unique personality and style in
-                        the best possible light.</p>
+                    <p>Professional headshots and personal portraits that showcase your unique personality and style in the best possible light.</p>
                 </div>
-                <div class="service-card">
+                <div>
                     <div class="service-icon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="31" r="11"/><path d="M17.500 22 10 5h9l5 11 5-11h9l-7.500 17"/><path d="m24 25.500 1.750 3.600 3.950.550-2.850 2.750.700 3.900L24 34.450l-3.550 1.850.700-3.900-2.850-2.750 3.950-.550Z"/></svg></div>
                     <h3>Sports</h3>
-                    <p>High-energy sports photography that captures the intensity, emotion, and decisive moments of
-                        athletic excellence.</p>
+                    <p>High-energy sports photography that captures the intensity, emotion, and decisive moments of athletic excellence.</p>
                 </div>
-                <div class="service-card">
+                <div>
                     <div class="service-icon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 9 45 18.500 24 28 3 18.500Z"/><path d="M12 23v10c0 3 5.500 6 12 6s12-3 12-6V23M41 20.500V33"/><circle cx="41" cy="35.500" r="2"/></svg></div>
                     <h3>Ceremonies</h3>
-                    <p>Document important life ceremonies and events with elegance and professionalism, preserving
-                        memories for generations.</p>
+                    <p>Document important life ceremonies and events with elegance and professionalism, preserving memories for generations.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials">
-        <div class="container">
-            <h2>Client Testimonials</h2>
+        <section class="section container about" id="about">
+            <img src="Home/about.webp" width="1122" height="1402" loading="lazy" alt="Black and white portrait of a bearded man under falling water">
+            <div>
+                <h2>About us</h2>
+                <p>Sylva Lens is a creative photography brand dedicated to capturing moments with depth, emotion and intention. Built on a passion for visual storytelling, the brand focuses on turning everyday scenes into timeless images that speak without words.</p>
+                <p>Every image created under Sylva Lens is a careful balance of light, mood, and composition where detail is not overlooked, and simplicity becomes sophistication. With a distinct cinematic style, the brand captures more than just appearances, it captures presence, emotion, and identity in its most polished form.</p>
+                <p>Sylva Lens is committed to delivering a tailored visual experience, where each frame feels exclusive, timeless and artfully curated. Designed for those who value quality and distinction, the brand stands as a signature of modern elegance in photography.</p>
+                <p class="italic">With Sylva Lens, trust and customer satisfaction is what we prioritise. So give us a call/dm and you wouldn't regret it.</p>
+            </div>
+        </section>
+
+        <section class="section container">
+            <h2>Client testimonials</h2>
             <div class="testimonial-grid">
-                <div class="testimonial-card">
-                    <p>"Sylva Lens captured our wedding day perfectly. Every photo tells a story and brings back the
-                        emotions of that beautiful day. Highly recommended!"</p>
-                    <span>- Amal</span>
-                </div>
-                <div class="testimonial-card">
-                    <p>"Amazing experience and excellent delivery. Highly recommended."</p>
-                    <span>- Hafsah</span>
-                </div>
-                <div class="testimonial-card">
-                    <p>"Creative, professional, and quick response. Perfect results!"</p>
-                    <span>- Haneefa</span>
-                </div>
+                <blockquote>
+                    <p class="italic">&ldquo;Sylva Lens captured our wedding day perfectly. Every photo tells a story and brings back the emotions of that beautiful day. Highly recommended!&rdquo;</p>
+                    <cite>Amal</cite>
+                </blockquote>
+                <blockquote>
+                    <p class="italic">&ldquo;Amazing experience and excellent delivery. Highly recommended.&rdquo;</p>
+                    <cite>Hafsah</cite>
+                </blockquote>
+                <blockquote>
+                    <p class="italic">&ldquo;Creative, professional, and quick response. Perfect results!&rdquo;</p>
+                    <cite>Haneefa</cite>
+                </blockquote>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Us</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>Sylva Lens is a creative photography brand dedicated to capturing moments with depth, emotion and
-                        intention. Built on a passion for visual storytelling, the brand focuses on turning everyday
-                        scenes into timeless images that speak without words.</p>
-                    <p>Every image created under Sylva Lens is a careful balance of light, mood, and composition where
-                        detail is not overlooked, and simplicity becomes sophistication. With a distinct cinematic
-                        style, the brand captures more than just appearances, it captures presence, emotion, and
-                        identity in its most polished form.</p>
-                    <p>Sylva Lens is committed to delivering a tailored visual experience, where each frame feels
-                        exclusive, timeless and artfully curated. Designed for those who value quality and distinction,
-                        the brand stands as a signature of modern elegance in photography.</p>
-                </div>
-                <div class="about-overlay">
-                    <p>With Sylva Lens, trust and customer satisfaction is what we prioritise. So give us a call/dm and
-                        you wouldn't regret it.</p>
-                </div>
+        <section class="section container contact" id="contact">
+            <div class="contact-intro">
+                <h2>Get in touch</h2>
+                <p>Ready to capture your special moments? Let's discuss your photography needs and create something beautiful together.</p>
+                <img src="Portraits/IMG_3113.webp" width="1200" height="857" alt="Portrait of a woman looking over a woven tray" loading="lazy">
             </div>
-        </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio">
-        <div class="container">
-            <h2>Portfolio</h2>
-
-            <!-- Weddings Category -->
-            <div class="category-section">
-                <h3 class="category-title">Weddings</h3>
-                <p class="category-description">Capturing timeless moments of love and celebration</p>
-                <div class="portfolio-showcase">
-                    <div class="portfolio-grid">
-                        <div class="portfolio-item lazy-loading" data-src="Weddings/IMG_1853.JPG" data-loaded="false">
-                            <div class="image-placeholder">
-                                <div class="loading-spinner"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="category-actions">
-                        <a href="weddings.html" class="btn gallery-btn">View Wedding Gallery</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Portrait Category -->
-            <div class="category-section">
-                <h3 class="category-title">Portrait</h3>
-                <p class="category-description">Professional headshots and personal portraits</p>
-                <div class="portfolio-showcase">
-                    <div class="portfolio-grid">
-                        <div class="portfolio-item lazy-loading" data-src="Portraits/DSC_4036.jpg" data-loaded="false">
-                            <div class="image-placeholder">
-                                <div class="loading-spinner"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="category-actions">
-                        <a href="portraits.html" class="btn gallery-btn">View Portrait Gallery</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Sports Category -->
-            <div class="category-section">
-                <h3 class="category-title">Sports</h3>
-                <p class="category-description">Action shots and athletic achievements</p>
-                <div class="portfolio-showcase">
-                    <div class="portfolio-grid">
-                        <div class="portfolio-item lazy-loading" data-src="Sports/IMG_7197.jpg" data-loaded="false">
-                            <div class="image-placeholder">
-                                <div class="loading-spinner"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="category-actions">
-                        <a href="sports.html" class="btn gallery-btn">View Sports Gallery</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Ceremonies Category -->
-            <div class="category-section">
-                <h3 class="category-title">Ceremonies</h3>
-                <p class="category-description">Special events and milestone celebrations</p>
-                <div class="portfolio-showcase">
-                    <div class="portfolio-grid">
-                        <div class="portfolio-item lazy-loading" data-src="Ceremonies/IMG_0448.jpeg"
-                            data-loaded="false">
-                            <div class="image-placeholder">
-                                <div class="loading-spinner"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="category-actions">
-                        <a href="ceremonies.html" class="btn gallery-btn">View Ceremonies Gallery</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pre Wedding Category -->
-            <div class="category-section">
-                <h3 class="category-title">Pre Wedding</h3>
-                <p class="category-description">Engagement sessions and bridal portraits</p>
-                <div class="portfolio-showcase">
-                    <div class="portfolio-grid">
-                        <div class="portfolio-item lazy-loading" data-src="Pre weddings/IMG_0642.jpg"
-                            data-loaded="false">
-                            <div class="image-placeholder">
-                                <div class="loading-spinner"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="category-actions">
-                        <a href="pre-weddings.html" class="btn gallery-btn">View Pre Wedding Gallery</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Creative Category -->
-            <div class="category-section">
-                <h3 class="category-title">Creative</h3>
-                <p class="category-description">Artistic and conceptual photography</p>
-                <div class="portfolio-showcase">
-                    <div class="portfolio-grid">
-                        <div class="portfolio-item lazy-loading" data-src="Creative/IMG_8815.jpg" data-loaded="false">
-                            <div class="image-placeholder">
-                                <div class="loading-spinner"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="category-actions">
-                        <a href="creative.html" class="btn gallery-btn">View Creative Gallery</a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <p>Ready to capture your special moments? Let's discuss your photography needs and create something
-                beautiful together.</p>
             <form id="contact-form" action="https://formspree.io/f/mwvayoaa" method="POST" class="contact-form">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" placeholder="Your Name" required>
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="you@example.com" required>
-                <label for="phone">Phone number</label>
-                <input type="tel" id="phone" name="phone" placeholder="+234 800 000 0000" required>
-                <label for="project">Project Type</label>
-                <select id="project" name="project" required>
-                    <option value="Weddings">Weddings</option>
-                    <option value="Portrait">Portrait</option>
-                    <option value="Sports">Sports</option>
-                    <option value="Ceremonies">Ceremonies</option>
-                    <option value="Pre Wedding">Pre Wedding</option>
-                    <option value="Creative">Creative</option>
-                </select>
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="4" placeholder="Tell us about your idea..."
-                    required></textarea>
-                <button class="contact-button" type="submit">Send a Message</button>
+                <label>Name
+                    <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+                </label>
+                <label>Email
+                    <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                </label>
+                <label>Phone number
+                    <input type="tel" id="phone" name="phone" placeholder="0800 000 0000" autocomplete="tel" required>
+                </label>
+                <label>Project type
+                    <select id="project" name="project" required>
+                        <option value="Weddings">Weddings</option>
+                        <option value="Portrait">Portrait</option>
+                        <option value="Sports">Sports</option>
+                        <option value="Ceremonies">Ceremonies</option>
+                        <option value="Pre Wedding">Pre Wedding</option>
+                        <option value="Creative">Creative</option>
+                    </select>
+                </label>
+                <label>Message
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us about your idea" required></textarea>
+                </label>
+                <button class="button solid" type="submit">Send a message</button>
             </form>
-            <p id="form-confirmation" class="form-confirmation">Thank you! Your message has been sent.</p>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-content">
+    <footer class="footer container">
+        <div class="footer-row">
             <p>&copy; 2026 Sylva Lens. All rights reserved.</p>
-            <ul class="footer-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <ul>
+                <li><a href="https://www.tiktok.com/@sylvalens" target="_blank" rel="noopener">TikTok</a></li>
+                <li><a href="https://www.instagram.com/sylvalens?igsh=MTlsNXpkM2wwODU0OA==" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://wa.link/clluxg" target="_blank" rel="noopener">WhatsApp</a></li>
+                <li><a href="mailto:sylvaphotography1@gmail.com">Email</a></li>
             </ul>
-            <div class="social-links">
-                <a href="https://www.tiktok.com/@sylvalens" target="_blank">TikTok</a>
-                <a href="mailto:sylvaphotography1@gmail.com">Email</a>
-                <a href="https://www.instagram.com/sylvalens?igsh=MTlsNXpkM2wwODU0OA==" target="_blank">Instagram</a>
-                <a href="https://wa.link/clluxg" target="_blank">WhatsApp</a>
-            </div>
         </div>
     </footer>
 
-    <!-- Image Modal -->
-    <div id="image-modal" class="image-modal">
-        <div class="modal-content">
-            <button class="modal-close" id="modal-close">&times;</button>
-            <img id="modal-image" class="modal-image" src="" alt="Portfolio Image">
-        </div>
-    </div>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            // Hero Carousel - Rotate through reference images
-            const heroSection = document.querySelector('.hero');
-            const carouselImages = [
-                'Reference/Home_Image.PNG',
-                'Reference/IMG_5491.JPG',
-                'Reference/IMG_8240.JPG',
-                'Reference/IMG_9853.JPG'
-            ];
-            // Background positions to keep faces visible
-            const backgroundPositions = [
-                'center center',     // Home_Image - center
-                'center 30%',        // IMG_5491 - center 30%
-                'center 30%',        // IMG_8240 - center 30%
-                'center 30%'         // IMG_9853 - center 30%
-            ];
-            let currentImageIndex = -1;
-
-            // Preload all carousel images to prevent glitching
-            carouselImages.forEach(imagePath => {
-                const img = new Image();
-                img.src = imagePath;
-            });
-
-            function getRandomDuration() {
-                return Math.random() * 2000 + 4000; // 4-6 seconds in milliseconds
-            }
-
-            function rotateHeroImage() {
-                currentImageIndex = (currentImageIndex + 1) % carouselImages.length;
-                const imageUrl = carouselImages[currentImageIndex];
-                const bgPosition = backgroundPositions[currentImageIndex];
-
-                // Temporarily disable all transitions
-                const originalTransition = heroSection.style.transition;
-                heroSection.style.transition = 'none';
-
-                // Set both properties immediately without animation
-                heroSection.style.backgroundPosition = bgPosition;
-                heroSection.style.backgroundImage = `url('${imageUrl}')`;
-
-                // Force reflow to apply changes immediately
-                void heroSection.offsetHeight;
-
-                // Re-enable transition after properties are set
-                heroSection.style.transition = 'background-image 1s ease-in-out';
-
-                // Schedule next rotation with random duration
-                setTimeout(rotateHeroImage, getRandomDuration());
-            }
-
-            // Start carousel with initial delay
-            setTimeout(rotateHeroImage, getRandomDuration());
-
-            const form = document.getElementById('contact-form');
-            if (form) {
-                const phoneInput = document.getElementById('phone');
-                if (phoneInput) {
-                    phoneInput.addEventListener('blur', function () {
-                        let value = phoneInput.value.trim();
-                        if (value.startsWith('0')) {
-                            phoneInput.value = value.substring(1);
-                        }
-                    });
-                }
-
-                form.addEventListener('submit', function () {
-                    if (phoneInput) {
-                        let value = phoneInput.value.trim();
-                        if (value.startsWith('0')) {
-                            value = value.substring(1);
-                        }
-                        if (!value.startsWith('+234')) {
-                            phoneInput.value = '+234 ' + value;
-                        } else {
-                            phoneInput.value = value;
-                        }
-                    }
-                    const confirmation = document.getElementById('form-confirmation');
-                    setTimeout(function () {
-                        form.reset();
-                        if (confirmation) {
-                            confirmation.classList.add('visible');
-                            setTimeout(function () {
-                                confirmation.classList.remove('visible');
-                            }, 3500);
-                        }
-                    }, 700);
-                });
-            }
-
-            const modal = document.getElementById('image-modal');
-            const modalImage = document.getElementById('modal-image');
-            const modalClose = document.getElementById('modal-close');
-            const portfolioItems = document.querySelectorAll('.portfolio-item:not(.upload-slot)');
-
-            function handlePortfolioClick(item) {
-                // If item is in error state, retry loading instead of opening modal
-                if (item.classList.contains('error')) {
-                    retryLoadImage(item);
-                    return;
-                }
-
-                const backgroundImage = item.style.backgroundImage;
-                if (backgroundImage) {
-                    const urlMatch = backgroundImage.match(/url\(["']?(.*?)["']?\)/);
-                    if (urlMatch && urlMatch[1]) {
-                        modalImage.src = urlMatch[1];
-                        modal.classList.add('active');
-                        document.body.style.overflow = 'hidden';
-                    }
-                }
-            }
-
-            function convertToLazyLoading() {
-                const items = document.querySelectorAll('.portfolio-item:not(.upload-slot):not(.lazy-loading)');
-                items.forEach(item => {
-                    const backgroundImage = item.style.backgroundImage;
-                    if (backgroundImage && backgroundImage.includes('url(')) {
-                        const urlMatch = backgroundImage.match(/url\(['"]?([^'"]+)['"]?\)/);
-                        if (urlMatch && urlMatch[1]) {
-                            const imageUrl = urlMatch[1];
-                            item.style.backgroundImage = '';
-                            item.classList.add('lazy-loading');
-                            item.setAttribute('data-src', imageUrl);
-                            item.setAttribute('data-loaded', 'false');
-                            item.innerHTML = '<div class="image-placeholder"><div class="loading-spinner"></div></div>';
-                        }
-                    }
-                });
-            }
-
-            function initializeLazyLoading() {
-                const lazyImages = document.querySelectorAll('.portfolio-item.lazy-loading');
-                const showcaseImages = document.querySelectorAll('.portfolio-showcase .portfolio-item.lazy-loading');
-                showcaseImages.forEach(item => {
-                    loadLazyImage(item);
-                });
-                preloadAboveFoldImages();
-                if ('IntersectionObserver' in window) {
-                    const imageObserver = new IntersectionObserver((entries, observer) => {
-                        entries.forEach(entry => {
-                            if (entry.isIntersecting) {
-                                const lazyItem = entry.target;
-                                loadLazyImage(lazyItem);
-                                observer.unobserve(lazyItem);
-                            }
-                        });
-                    }, {
-                        rootMargin: '100px 0px',
-                        threshold: 0.01
-                    });
-                    lazyImages.forEach(img => {
-                        imageObserver.observe(img);
-                    });
-                } else {
-                    lazyImages.forEach(img => {
-                        loadLazyImage(img);
-                    });
-                }
-            }
-
-            function preloadAboveFoldImages() {
-                const aboveFoldImages = document.querySelectorAll('.portfolio-item.lazy-loading:nth-child(-n+9)');
-                const highPriorityImages = Array.from(aboveFoldImages).slice(0, 3);
-                highPriorityImages.forEach(item => {
-                    loadLazyImage(item);
-                });
-                setTimeout(() => {
-                    const mediumPriorityImages = Array.from(aboveFoldImages).slice(3, 9);
-                    mediumPriorityImages.forEach(item => {
-                        loadLazyImage(item);
-                    });
-                }, 100);
-            }
-
-            function loadLazyImage(lazyItem) {
-                const src = lazyItem.getAttribute('data-src');
-                if (src && lazyItem.getAttribute('data-loaded') === 'false') {
-                    lazyItem.setAttribute('data-loaded', 'loading');
-                    const supportsWebP = checkWebPSupport();
-                    const imageSrc = supportsWebP ? convertToWebP(src) : src;
-                    const img = new Image();
-                    img.decoding = 'async';
-                    img.onload = function () {
-                        lazyItem.style.backgroundImage = `url('${imageSrc}')`;
-                        lazyItem.classList.remove('lazy-loading');
-                        lazyItem.classList.add('loaded');
-                        lazyItem.setAttribute('data-loaded', 'true');
-                        const placeholder = lazyItem.querySelector('.image-placeholder');
-                        if (placeholder) {
-                            placeholder.remove();
-                        }
-                    };
-                    img.onerror = function () {
-                        if (supportsWebP && imageSrc !== src) {
-                            const fallbackImg = new Image();
-                            fallbackImg.decoding = 'async';
-                            fallbackImg.onload = function () {
-                                lazyItem.style.backgroundImage = `url('${src}')`;
-                                lazyItem.classList.remove('lazy-loading');
-                                lazyItem.classList.add('loaded');
-                                lazyItem.setAttribute('data-loaded', 'true');
-                                const placeholder = lazyItem.querySelector('.image-placeholder');
-                                if (placeholder) {
-                                    placeholder.remove();
-                                }
-                            };
-                            fallbackImg.onerror = function () {
-                                handleImageError(lazyItem);
-                            };
-                            fallbackImg.src = src;
-                        } else {
-                            handleImageError(lazyItem);
-                        }
-                    };
-                    img.src = imageSrc;
-                }
-            }
-
-            function checkWebPSupport() {
-                const canvas = document.createElement('canvas');
-                canvas.width = 1;
-                canvas.height = 1;
-                return canvas.toDataURL('image/webp').indexOf('image/webp') === 5;
-            }
-
-            function convertToWebP(src) {
-                return src.replace(/\.(jpg|jpeg|png)$/i, '.webp');
-            }
-
-            function handleImageError(lazyItem) {
-                lazyItem.classList.remove('lazy-loading');
-                lazyItem.classList.add('error');
-                lazyItem.setAttribute('data-loaded', 'error');
-                const placeholder = lazyItem.querySelector('.image-placeholder');
-                if (placeholder) {
-                    placeholder.innerHTML = `
-                        <div class="error-icon">⚠️</div>
-                        <span class="error-text">Failed to load</span>
-                        <button class="reload-btn" title="Retry loading image">🔄</button>
-                    `;
-                    // Add click handler for reload button
-                    const reloadBtn = placeholder.querySelector('.reload-btn');
-                    if (reloadBtn) {
-                        reloadBtn.addEventListener('click', function (e) {
-                            e.stopPropagation(); // Prevent triggering portfolio click
-                            retryLoadImage(lazyItem);
-                        });
-                    }
-                }
-            }
-
-            function retryLoadImage(lazyItem) {
-                // Reset the item to lazy-loading state
-                lazyItem.classList.remove('error');
-                lazyItem.classList.add('lazy-loading');
-                lazyItem.setAttribute('data-loaded', 'false');
-                lazyItem.style.backgroundImage = '';
-
-                // Recreate the placeholder
-                lazyItem.innerHTML = '<div class="image-placeholder"><div class="loading-spinner"></div></div>';
-
-                // Retry loading
-                loadLazyImage(lazyItem);
-            }
-
-            portfolioItems.forEach(item => {
-                item.addEventListener('click', function () {
-                    handlePortfolioClick(this);
-                });
-            });
-
-            convertToLazyLoading();
-            setTimeout(initializeLazyLoading, 100);
-
-            modalClose.addEventListener('click', function () {
-                modal.classList.remove('active');
-                document.body.style.overflow = '';
-            });
-
-            modal.addEventListener('click', function (e) {
-                if (e.target === modal) {
-                    modal.classList.remove('active');
-                    document.body.style.overflow = '';
-                }
-            });
-
-            document.addEventListener('keydown', function (e) {
-                if (e.key === 'Escape' && modal.classList.contains('active')) {
-                    modal.classList.remove('active');
-                    document.body.style.overflow = '';
-                }
-            });
-        });
-    </script>
+    <script src="site.js"></script>
 </body>
-
 </html>
